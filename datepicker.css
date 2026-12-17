@@ -1,0 +1,41 @@
+.datepicker {
+    background-color: #333333;
+    color: #fff;
+}
+.datepicker table {
+    background-color: #333;
+}
+.datepicker td, .datepicker th {
+    color: #fff;
+}
+.datepicker td.day:hover, .datepicker td.day.focused {
+    background: #b4b4b4;
+    color: #fff;
+}
+.datepicker td.active, .datepicker td.active:hover, .datepicker td.active:focus {
+    background-color: #007bff;
+    color: #fff;
+}
+.datepicker td.today, .datepicker td.today:hover, .datepicker td.today:focus {
+    background-color: #666;
+    color: #fff;
+}
+.datepicker .datepicker-switch {
+    background-color: #444;
+    color: #fff;
+}
+.datepicker .prev, .datepicker .next {
+    color: #fff;
+}
+.datepicker .prev:hover, .datepicker .next:hover {
+    background: #666;
+    color: #fff;
+}
+.datepicker .datepicker-switch:hover {
+    background: #666;
+    color: #fff;
+}
+
+#datepicker::placeholder {
+    color: #0c0c0c;
+}
